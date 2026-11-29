@@ -846,3 +846,248 @@ body #product { margin: 8rem 0 !important; overflow: hidden; }
   #product .swiper-wrapper { gap: 0; }
   #product .swiper-slide { flex: 0 0 92%; width: 92% !important; }
 }
+
+/* ===== /philosophy — reproduction fidèle de la page Philosophy d'origine ===== */
+
+@media (min-width: 767.99px) {
+  .philosophy .container { margin: 0 auto; max-width: 92%; }
+}
+.philosophy .container { position: relative; }
+
+/* Section rhythm (overrides the global `body section` !important margins) */
+body #philosophy { margin-top: 0 !important; margin-bottom: 8rem !important; }
+body .p-ingradients { margin-top: 8rem !important; margin-bottom: 8rem !important; }
+body .m-0.parallax { margin: 0 !important; }
+body #p-proven { margin-top: 8rem !important; margin-bottom: 8rem !important; }
+body #p-benefit { margin-top: 8rem !important; margin-bottom: 0 !important; }
+@media (max-width: 767.98px) {
+  body #philosophy { margin-top: 0 !important; margin-bottom: 4rem !important; }
+  body .p-ingradients, body #p-proven { margin: 4rem 0 !important; }
+  body .m-0.parallax { margin: 0 !important; }
+  body #p-benefit { margin-top: 4rem !important; margin-bottom: 0 !important; }
+}
+
+/* Intro — Be True / Be Kind */
+#philosophy { margin-top: 0; position: relative; }
+#philosophy .philosophy__intro {
+  display: flex; flex-direction: column; height: 100vh; justify-content: space-between;
+  padding-bottom: 5vh; padding-top: 15vh; position: relative; z-index: 1;
+}
+#philosophy .philosophy__intro-bg {
+  background-position: 50%; background-repeat: no-repeat; background-size: contain;
+  height: 100vh; left: 0; position: absolute; top: 0; width: 100%;
+}
+#philosophy .philosophy__intro h1 {
+  font-size: 10.3rem; position: relative; text-transform: none; top: -1rem;
+  white-space: nowrap; z-index: 2;
+}
+#philosophy .philosophy__intro img {
+  height: auto; left: 50%; position: absolute; top: 50%; transform: translate(-50%, -50%); width: 75%;
+}
+#philosophy .philosophy__intro .arrowlong { position: absolute; right: 10%; top: 33%; }
+#philosophy .philosophy__intro-bottom { align-items: flex-end; display: flex; justify-content: space-between; }
+@media (max-width: 767.98px) {
+  #philosophy .philosophy__intro { height: calc(var(--vhmobilebar, 1vh) * 100); }
+  #philosophy .philosophy__intro h1 { font-size: 25vw; }
+  #philosophy .philosophy__intro .arrowlong { left: 50%; margin-top: 2rem; position: relative; transform: translate(-50%); }
+  #philosophy .philosophy__intro-bottom { align-items: flex-start; flex-direction: column-reverse; }
+}
+
+/* Shared half-grid layout (scoped to this page so other routes are untouched) */
+#philosophy .half__grid, #p-proven .half__grid {
+  align-items: center; display: flex; flex-direction: row; justify-content: space-between;
+  overflow: hidden; width: 100%;
+}
+@media (min-width: 767.99px) {
+  #philosophy .half__grid, #p-proven .half__grid { height: 120vh; min-height: 65rem; }
+}
+@media (max-width: 767.98px) {
+  #philosophy .half__grid, #p-proven .half__grid { flex-direction: column; }
+}
+#philosophy .half__grid-content, #philosophy .half__grid-img,
+#p-proven .half__grid-content, #p-proven .half__grid-img { width: 50%; }
+#philosophy .half__grid-content {
+  display: flex; flex-direction: column; height: 100%; justify-content: space-between;
+  max-height: 52rem; overflow: hidden; padding: 0 calc(4% + .75rem);
+}
+#philosophy .half__grid-img { height: 100%; }
+#philosophy .half__grid-img .parallax-image { height: 110vh !important; }
+@media (min-width: 767.99px) {
+  #philosophy .half__grid-img img { height: 110% !important; }
+}
+@media (max-width: 767.98px) {
+  #philosophy .half__grid-img img { height: 100% !important; }
+}
+#philosophy .half__grid-img img, #p-proven .half__grid-img img { height: 100%; object-fit: cover; width: 100%; }
+@media (max-width: 767.98px) {
+  #philosophy .half__grid-content, #p-proven .half__grid-content { order: 1; width: 100%; }
+  #philosophy .half__grid-img, #p-proven .half__grid-img { order: 2; width: 100%; }
+  #philosophy .half__grid-content { padding: 1.6rem; }
+}
+@media (min-width: 767.99px) { #philosophy .half__grid-img { height: 100%; } }
+
+/* Honest products section */
+#philosophy .half__grid.philosophy .half__grid-img {
+  display: flex; flex-direction: row; height: 100%; justify-content: space-around;
+}
+#philosophy .half__grid.philosophy .half__grid-content,
+#p-proven .half__grid.philosophy .half__grid-content {
+  align-items: center; display: flex; height: 85%; justify-content: space-between;
+}
+@media (max-width: 767.98px) {
+  #philosophy .half__grid.philosophy .half__grid-content,
+  #p-proven .half__grid.philosophy .half__grid-content { padding: 3rem 1.5rem; }
+}
+#philosophy .half__grid.philosophy .half__grid-text,
+#p-proven .half__grid.philosophy .half__grid-text { text-align: center; }
+#philosophy .half__grid.philosophy .half__grid-text svg,
+#p-proven .half__grid.philosophy .half__grid-text svg { vertical-align: baseline; }
+#philosophy .half__grid.philosophy .half__grid-text .icon-1,
+#p-proven .half__grid.philosophy .half__grid-text .icon-1 { display: inline; margin-bottom: 2rem; min-height: 2rem; min-width: 2rem; }
+#philosophy .half__grid.philosophy .half__grid-text .icon-2,
+#p-proven .half__grid.philosophy .half__grid-text .icon-2 { display: inline; margin: 6rem 0; }
+@media (max-width: 767.98px) {
+  #philosophy .half__grid.philosophy .half__grid-text .icon-2,
+  #p-proven .half__grid.philosophy .half__grid-text .icon-2 { margin: 4rem 0; }
+}
+#philosophy .half__grid.philosophy .half__grid-bottom img {
+  display: block; margin-bottom: 3rem; margin-left: auto; margin-right: auto; width: 42%;
+}
+@media (max-width: 767.98px) {
+  #philosophy .half__grid.philosophy .half__grid-bottom img { margin-top: 3rem; }
+}
+#philosophy .half__grid.philosophy .half__grid-desc,
+#p-proven .half__grid.philosophy .half__grid-desc,
+.philosophy .maxwidth-2 { max-width: 31.3rem; }
+#philosophy .half__grid.philosophy .half__grid-desc,
+#p-proven .half__grid.philosophy .half__grid-desc { margin: auto; text-align: center; }
+#philosophy .half__grid.philosophy .half__grid-desc-2,
+#p-proven .half__grid.philosophy .half__grid-desc-2 { font-size: 6.5rem; line-height: .5; margin-bottom: 2rem; }
+#philosophy .half__grid.philosophy .half__grid-desc-2 span { font-size: 3rem; }
+#philosophy .half__grid.philosophy .half__grid-title {
+  font-family: "PP Mori", sans-serif; font-size: 2.5rem; font-weight: 400;
+  letter-spacing: 0; line-height: 1.1; max-width: 21.8rem; text-transform: none;
+}
+@media (max-width: 767.98px) {
+  #philosophy .half__grid.philosophy .half__grid-title { font-size: 2.380952381rem; }
+}
+
+/* Radical transparency / sustainably made text sections */
+.philosophy .blank-space { margin: 24rem 0; }
+.philosophy .maxwidth { max-width: 23rem; }
+.philosophy .font-weight-normal { font-weight: 400; }
+.philosophy .text-none { text-transform: none !important; }
+.p-ingradients h2 { min-height: 119.8px; }
+@media (max-width: 767.98px) { .p-ingradients h2 { min-height: 116.5px; } }
+.p-ingradients-bottom { align-items: flex-end; display: flex; justify-content: space-between; }
+.p-ingradients .icon-circle-wrapper { cursor: pointer; position: relative; user-select: none; }
+@media (min-width: 767.99px) {
+  .p-ingradients .icon-circle-wrapper { align-items: center; display: flex; height: 4.8rem; justify-content: center; width: 4.8rem; }
+  .p-ingradients .icon-circle { height: 4.8rem; width: 4.8rem; }
+  .p-ingradients.right h2 { text-align: right; }
+  .p-ingradients.right .p-ingradients-bottom { flex-direction: row-reverse; }
+}
+@media (max-width: 767.98px) {
+  .p-ingradients .icon-circle-wrapper { margin-top: 1rem; pointer-events: none; }
+}
+.p-ingradients .icon-circle-wrapper svg { width: 1.5rem; }
+.p-ingradients .icon-circle { position: relative; will-change: transform; }
+.p-ingradients-desc { display: flex; flex-direction: row; }
+.p-ingradients-desc p:not(:last-child) { margin-right: 0; }
+@media (max-width: 767.98px) {
+  .philosophy .blank-space { margin: 8rem 0; }
+  .p-ingradients .icon-circle { height: 4rem; width: 4rem; }
+  .p-ingradients-desc { flex-direction: column; }
+  .p-ingradients-desc p:not(:last-child) { margin-bottom: 0; }
+}
+.p-ingradients .leaf-action {
+  bottom: 0; height: 100%; left: 0; overflow: visible; pointer-events: none;
+  position: absolute; right: 0; top: 0; width: 100%; z-index: 5;
+}
+.p-ingradients .leaf-action svg { bottom: 0; left: 0; opacity: 0; position: absolute; right: 0; top: 0; }
+
+/* Full-width parallax image band */
+.philosophy .m-0.parallax, .philosophy section.parallax { height: 80rem; overflow: hidden; width: 100%; }
+.philosophy .m-0.parallax .parallax-image, .philosophy section.parallax .parallax-image { height: calc(80rem + 10vh); }
+.philosophy .parallax-image img { height: 100%; object-fit: cover; width: 100%; }
+@media (max-width: 767.98px) {
+  .philosophy .m-0.parallax, .philosophy section.parallax { height: 25rem; }
+  .philosophy .m-0.parallax .parallax-image, .philosophy section.parallax .parallax-image { height: calc(25rem + 10vh); }
+}
+
+/* Proven ingredients marquee section */
+#p-proven .half__grid { background: #232323; color: #fff; position: relative; }
+#p-proven .half__grid .marquee-container { display: flex; gap: 2.5rem; height: 100%; overflow: hidden; position: relative; }
+#p-proven .half__grid .marquee-y { height: 100%; overflow: hidden; position: relative; width: calc(50% - 1.25rem); }
+@media (max-width: 767.98px) {
+  #p-proven .half__grid .marquee-container { flex-direction: row; height: auto; width: 100%; }
+  #p-proven .half__grid .marquee-y { height: 18rem; width: 100%; }
+  #p-proven .half__grid .marquee-y:last-child { display: none; }
+}
+#p-proven .half__grid .philosophy__ingredients {
+  align-items: center; display: flex; flex-direction: column; font-size: 1.2rem;
+  font-style: normal; font-weight: 400; gap: 2rem; height: fit-content;
+  letter-spacing: 0; line-height: 1.2; will-change: transform;
+}
+@media (max-width: 767.98px) {
+  #p-proven .half__grid .philosophy__ingredients { flex-direction: row; height: auto; width: 100%; }
+}
+#p-proven .half__grid .philosophy__ingredients.reverse { flex-direction: column-reverse; }
+@media (max-width: 767.98px) {
+  #p-proven .half__grid .philosophy__ingredients.reverse { flex-direction: row-reverse; height: auto; width: fit-content; }
+}
+#p-proven .half__grid .ingredients__card {
+  background: #fff; color: #3b3b3b; height: 25rem; padding: 1.5rem 1rem; width: 22rem;
+}
+@media (max-width: 767.98px) {
+  #p-proven .half__grid .ingredients__card { height: 18rem; min-width: 16rem; width: 100%; }
+}
+#p-proven .half__grid .ingredients__card-content {
+  align-items: flex-start; display: flex; flex-direction: column; height: 100%;
+  justify-content: space-between; max-width: 30%;
+}
+#p-proven .half__grid .ingredients__card .img-wrapper {
+  background-color: #f3f3f3; border-radius: 100%; height: 5rem; overflow: hidden; padding: .5rem; width: 5rem;
+}
+@media (max-width: 767.98px) {
+  #p-proven .half__grid .ingredients__card .img-wrapper { height: 70px; width: 70px; }
+}
+#p-proven .half__grid .ingredients__card img {
+  border-radius: 100%; height: 100%; mix-blend-mode: multiply; object-fit: cover; width: 100%;
+}
+#p-proven .half__grid-img {
+  display: flex; flex-direction: row; justify-content: flex-start;
+  padding: 0 calc(4% + .75rem); position: relative; width: 55%;
+}
+@media (max-width: 767.98px) {
+  #p-proven .half__grid-img { height: auto; padding: 0; position: absolute; top: 50%; transform: translateY(-50%); width: 100%; }
+}
+#p-proven .half__grid-content { overflow: visible !important; }
+@media (max-width: 767.98px) { #p-proven .half__grid-content { max-height: none; } }
+@media (min-width: 767.99px) { #p-proven .half__grid-content { width: 45%; } }
+#p-proven .half__grid.philosophy .half__grid-title {
+  font-family: "PP Mori", sans-serif; font-size: 4rem; font-weight: 400;
+  letter-spacing: 0; line-height: 1.1; text-transform: none;
+}
+#p-proven .half__grid-content .half__grid-title { max-width: 40rem; }
+@media (min-width: 767.99px) { #p-proven .half__grid-text { max-width: 40rem; } }
+@media (max-width: 767.98px) { #p-proven .half__grid.philosophy .half__grid-title { font-size: 2.380952381rem; } }
+#p-proven .half__grid-bottom { width: 100%; }
+#p-proven .half__grid-desc2 { font-size: 2.5rem; }
+@media (max-width: 767.98px) { #p-proven .half__grid-desc2 { font-size: 2.380952381rem; } }
+#p-proven .half__grid-desc2 span { font-size: inherit; }
+#p-proven .half__grid .btn__icon { margin-top: 4rem; }
+@media (min-width: 767.99px) { #p-proven .half__grid .btn__icon { margin: auto; max-width: 90%; } }
+#p-proven .half__grid-text { text-align: center; }
+#p-proven .half__grid-desc2 { line-height: .5; }
+
+/* Benefits row */
+#p-benefit .p-benefit-icon {
+  align-items: center; background: #f9f9f9; border-radius: 100%; display: flex;
+  flex-direction: row; height: 8.4rem; justify-content: center; margin-bottom: 1rem;
+  margin-left: auto; margin-right: auto; width: 8.4rem;
+}
+#p-benefit .p-benefit-icon .image { height: 1.9rem; width: auto; }
+#p-benefit .p-benefit-icon svg { height: 3.2rem; max-width: 3.2rem; width: auto; }
+#p-benefit .p-benefit-text { max-width: 50%; text-align: center; }
+#p-benefit .row > * { align-items: center; display: flex; flex-direction: column; justify-content: center; }
