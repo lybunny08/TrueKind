@@ -1,3 +1,5 @@
+import ProvenMarquee from "./ProvenMarquee";
+
 const INGREDIENTS = [
   {
     name: "Glycolic Acid",
@@ -137,33 +139,6 @@ function CleanBeautyIcon() {
   );
 }
 
-function IngredientCard({ ingredient }: { ingredient: (typeof INGREDIENTS)[number] }) {
-  return (
-    <li className="ingredients__card">
-      <div className="ingredients__card-content">
-        <div className="img-wrapper">
-          <div className="media-img n-a">
-            <img src={ingredient.image} alt={ingredient.name} decoding="async" draggable={false} />
-          </div>
-        </div>
-        <p>{ingredient.name}</p>
-      </div>
-    </li>
-  );
-}
-
-function IngredientMarquee({ reverse = false }: { reverse?: boolean }) {
-  return (
-    <div className="marquee-y">
-      <ul className={`philosophy__ingredients ${reverse ? "reverse marquee__inner-y-reverse" : "marquee__inner-y"}`}>
-        {MARQUEE_CARDS.map((card) => (
-          <IngredientCard key={reverse ? `reverse-${card.key}` : card.key} ingredient={card} />
-        ))}
-      </ul>
-    </div>
-  );
-}
-
 function TransparencySection({ right = false }: { right?: boolean }) {
   return (
     <section className={`p-ingradients${right ? " right" : ""}`}>
@@ -294,10 +269,7 @@ export default function PhilosophyPage() {
       <section id="p-proven">
         <div className="half__grid philosophy" style={{ background: "#232323", color: "#ffffff" }}>
           <div className="half__grid-img">
-            <div className="marquee-container">
-              <IngredientMarquee />
-              <IngredientMarquee reverse />
-            </div>
+            <ProvenMarquee cards={MARQUEE_CARDS} />
           </div>
           <div className="half__grid-content">
             <div className="half__grid-text">
