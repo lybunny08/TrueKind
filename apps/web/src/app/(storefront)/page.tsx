@@ -8,7 +8,7 @@ import { InstagramSection } from "@/components/sections/InstagramSection";
 
 export default function Home() {
   return (
-    <>
+    <div className="index">
       <Hero />
       <BrandCommitments />
       <ProductCollections />
@@ -16,6 +16,6 @@ export default function Home() {
       <PromotionalSection />
       <JournalSection />
       <InstagramSection />
-    </>
+    </div>
   );
 }

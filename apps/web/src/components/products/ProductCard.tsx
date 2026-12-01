@@ -6,6 +6,15 @@ import { useCart } from "@/contexts/cart";
 import { formatPrice } from "@/lib/utils";
 import type { Product } from "@/types";
 
+/** Couleurs de fond des cartes, telles que sur la page produits d'origine. */
+const CARD_COLORS: Record<string, string> = {
+  "Pure Brilliance": "#F1CCCF",
+  "Varnaya Blends": "#D8D0C4",
+  "Daily Dew": "#D0C8DF",
+  "Clear Difference": "#C2CDDE",
+  "C Luminance": "#F3D7AF",
+};
+
 /** Cart icon matching the original's .product__card-quickcart SVG exactly. */
 function CartIcon() {
   return (
@@ -19,7 +28,7 @@ function CartIcon() {
 
 export function ProductCard({ product }: { product: Product }) {
   const { addItem } = useCart();
-  const bg = product.collection === "Varnaya Blends" ? "rgb(216, 208, 196)" : "rgb(241, 204, 207)";
+  const bg = CARD_COLORS[product.collection] ?? "#F0CBCE";
 
   return (
     <Link
