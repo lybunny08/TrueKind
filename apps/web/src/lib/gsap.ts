@@ -3,15 +3,16 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CustomEase } from "gsap/CustomEase";
+import { Observer } from "gsap/Observer";
 import { useGSAP } from "@gsap/react";
 
 if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger, CustomEase, useGSAP);
+  gsap.registerPlugin(ScrollTrigger, CustomEase, Observer, useGSAP);
   CustomEase.create("tk-ease", "0.18,0.71,0.11,1");
 }
 
 export const TK_EASE = "tk-ease";
-export { gsap, ScrollTrigger, useGSAP };
+export { gsap, ScrollTrigger, Observer, useGSAP };
 
 /**
  * Reveal lines with a fallback timeout: even if requestAnimationFrame is

@@ -16,6 +16,7 @@ export function Preloader({ onDone }: { onDone: () => void }) {
     const finish = () => {
       if (done) return;
       done = true;
+      window.dispatchEvent(new Event("tk:preloader-done"));
       onDone();
     };
 
