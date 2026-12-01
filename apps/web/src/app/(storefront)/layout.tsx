@@ -1,5 +1,5 @@
 import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
+import { StorefrontFooter } from "@/components/layout/StorefrontFooter";
 import { CartDrawer } from "@/components/cart/CartDrawer";
 
 export default function StorefrontLayout({
@@ -11,7 +11,7 @@ export default function StorefrontLayout({
     <>
       <Header />
       <main>{children}</main>
-      <Footer />
+      <StorefrontFooter />
       <CartDrawer />
     </>
   );
