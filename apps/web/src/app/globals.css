@@ -454,6 +454,20 @@ body #footer { margin-top: 8rem !important; }
   body #connect { margin-top: 30% !important; }
 }
 
+/* ===== FOOTER - exact reference structure ===== */
+#footer .footer__wrapper li:not(:last-child) { margin-bottom: 1rem; }
+#footer .footer__email input[type="email"] { line-height: normal; }
+#footer .footer__parallax .wrapper { will-change: transform; }
+#footer .footer__parallax-image picture,
+#footer .footer__parallax-image img { display: block; height: 100%; width: 100%; }
+#footer .footer__parallax-image img { object-fit: cover; }
+#footer .footer__copyright > svg { display: inline; height: auto; max-width: 8rem; width: 100%; }
+#footer .footer__copyright > p.font-small { margin-top: calc(1rem + .4em); }
+@media (max-width: 767.98px) {
+  #footer .footer__copyright > p.font-small { margin-top: calc(1rem + .53em) !important; }
+}
+#footer .footer__copyright-links li .name { text-decoration: none; }
+
 #intro .intro__title h1 {
   font-size: 6.5rem;
   line-height: 1 !important;
